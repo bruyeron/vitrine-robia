@@ -67,10 +67,10 @@ export function Footer() {
         </div>
 
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-slate-500">© 2024 ROBIA Digital. Tous droits réservés.</p>
+          <p className="text-xs text-slate-500">© 2026 ROBIA Digital. Tous droits réservés.</p>
           <div className="flex items-center gap-2 text-xs text-slate-500">
             <MapPin size={12} />
-            <span>Paris, France</span>
+            <span>Antananarivo, Madagascar</span>
           </div>
         </div>
       </div>
