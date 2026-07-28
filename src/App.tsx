@@ -10,12 +10,14 @@ import { Pricing } from "../src/components/Pricing";
 import { FAQ } from "../src/components/FAQ";
 import { FinalCTA } from "../src/components/FinalCTA";
 import { Footer } from "../src/components/Footer";
+import SearchSection from "./components/SearchSection";
 
 export default function App() {
   return (
     <div className="min-h-screen bg-background font-['Inter',sans-serif] antialiased">
       <Navbar />
       <main>
+        <SearchSection />
         <Hero />
         <Problem />
         <Solution />
