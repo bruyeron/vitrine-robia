@@ -1,5 +1,6 @@
-import { MapPin, BadgeCheck, UsersRound , Funnel , CircleCheckBig } from "lucide-react";
-import RobiaLogo from "../assets/logo_snom.png"
+import { Link } from "react-router-dom";
+import { MapPin, BadgeCheck, UsersRound, Funnel, CircleCheckBig } from "lucide-react";
+import RobiaLogo from "../assets/logo_snom.png";
 
 const LINK_COLUMNS = [
   {
@@ -16,18 +17,33 @@ const LINK_COLUMNS = [
   },
 ] as const;
 
-const SOCIAL_ICONS = [BadgeCheck, UsersRound , Funnel , CircleCheckBig] as const;
+const SOCIAL_ICONS = [BadgeCheck, UsersRound, Funnel, CircleCheckBig] as const;
 
 export function Footer() {
   return (
     <footer className="bg-[#1E293B] px-6 pt-16 pb-8">
+      <div className="relative max-w-6xl mx-auto px-6 pt-18 pb-11">
+
+        {/* ── Hero tagline ── */}
+        <div className="text-center mb-18 select-none">
+          <p className="font-[Roboto] font-black leading-[0.92] tracking-[-0.045em] text-white/[0.08]"
+            style={{ fontSize: 'clamp(48px, 10vw, 120px)' }}>
+            BE FOUND.
+          </p>
+          <p className="font-[Roboto] font-black leading-[0.92] tracking-[-0.045em] text-turquoise"
+            style={{ fontSize: 'clamp(48px, 10vw, 120px)', textShadow: '0 0 60px rgba(20,184,166,0.35)' }}>
+            GROW.
+          </p>
+        </div>
+      </div>
+      
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-5 gap-10 pb-12 border-b border-white/10">
           {/* Brand */}
           <div className="md:col-span-2 space-y-4">
-            <a href="#" className="flex items-center">
+            <Link to="/" className="flex items-center">
               <img className="h-9 w-auto brightness-0 invert" src={RobiaLogo} alt="Logo Robia" />
-            </a>
+            </Link>
             <p className="text-slate-400 text-sm leading-relaxed max-w-xs">
               L'AI Execution Copilot qui gère votre présence en ligne pendant que vous vous
               occupez de votre activité.

@@ -1,6 +1,6 @@
 import { Navbar } from "../src/components/Navbar";
-import { Hero } from "../src/components/Hero";
-import { Problem } from "../src/components/Problem";
+import Hero  from "../src/components/Hero";
+import  Problem  from "../src/components/Problem";
 import { Solution } from "../src/components/Solution";
 import { Features } from "../src/components/Features";
 import { Benefits } from "../src/components/Benefits";
